@@ -1,0 +1,1 @@
+podman run -p 9001:8080 -v "%cd%/target/my-lambda-1.0-SNAPSHOT-shaded.jar:/var/task/app.jar" public.ecr.aws/lambda/java:17 com.example.lambda.Handler::handleRequest
